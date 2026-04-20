@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Admin Dashboard | Jaankari</title>
+
+  <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+  <link rel="stylesheet" href="/static/css/all.min.css">
+
+  <style>
+    body { background:#c8d1de; }
+
+    .stat-card {
+      border-radius:18px;
+      padding:18px;
+      text-align:center;
+      box-shadow:0 8px 20px rgba(0,0,0,.12);
+      transition:.3s;
+    }
+    /* FIX BUTTON ALIGNMENT */
+.action-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.action-cell input {
+  max-width: 100px;
+}
+
+td {
+  vertical-align: middle;
+}
+    .stat-card:hover {
+      transform:translateY(-4px);
+    }
+
+    .section-title {
+      margin-top:40px;
+      font-weight:700;
+      color:#2e7d32;
+    }
+
+    .admin-badge {
+      background:#ff5722;
+      color:white;
+      padding:4px 8px;
+      border-radius:10px;
+      font-size:12px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container-fluid">
+   <span class="navbar-brand d-flex align-items-center">
+  <img src="{{ url_for('static', filename='logo.png') }}"
+       style="height:40px; margin-right:10px;">
+  Jaankari – Admin Control Panel
+</span>
+    <a href="/logout" class="btn btn-outline-light btn-sm">Logout</a>
+  </div>
+</nav>
+
+<div class="container mt-4">
+
+  <!-- ================= APP STATS ================= -->
+  <div class="row mb-4">
+    <div class="col-md-3">
+      <div class="stat-card bg-success text-white">
+        <h3>{{ students }}</h3>
+        Students
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="stat-card bg-primary text-white">
+        <h3>{{ teachers }}</h3>
+        Teachers
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="stat-card bg-warning">
+        <h3>{{ total_pdfs }}</h3>
+        PDFs
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="stat-card bg-danger text-white">
+        <h3>{{ total_pookie_questions }}</h3>
+        Pookie Chats
+      </div>
+    </div>
+  </div>
+
+  
+<!-- ================= PENDING STUDENT APPROVAL ================= -->
+<h4 class="section-title">⏳ Pending Student Approvals</h4>
+
+<div class="card shadow mb-4">
+  <div class="card-body">
+
+    {% if pending_students and pending_students|length > 0 %}
+
+    <div class="row mb-3">
+      <div class="col-md-8">
+        <input type="text"
+               id="studentSearch"
+               class="form-control"
+               placeholder="🔍 Search by name or phone"
+               onkeyup="filterStudents()">
+      </div>
+
+      <div class="col-md-4">
+        <select id="statusFilter"
+                class="form-select"
+                onchange="filterStudents()">
+          <option value="all">All Status</option>
+          <option value="pending" selected>Pending</option>
+        </select>
+      </div>
+    </div>
+
+    <table class="table table-bordered table-hover" id="pendingStudentsTable">
+      <thead class="table-dark">
+        <tr>
+          <th>Name</th>
+          <th>Phone</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        
+        {% for s in pending_students %}
+        <tr data-status="pending">
+          <td>{{ s.first_name }} {{ s.last_name }}</td>
+          <td>{{ s.phone }}</td>
+          <td>
+            <a href="/admin/approve_student/{{ s.id }}"
+               class="btn btn-success btn-sm">
+              Approve
+            </a>
+            <a href="/admin/reject_student/{{ s.id }}"
+               class="btn btn-danger btn-sm">
+              Reject
+            </a>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+      
+    </table>
+
+    {% else %}
+      <div class="text-muted text-center">
+        No pending student registrations
+      </div>
+    {% endif %}
+
+  </div>
+</div>
+
+
+<!-- ================= STUDENTS SECTION ================= -->
+<h4 class="section-title">🎓 Students</h4>
+
+<!-- ADD STUDENT BUTTON -->
+<div class="mb-3">
+  <a href="/admin/add_student" class="btn btn-success">
+    ➕ Add Student
+  </a>
+</div>
+
+<div class="card shadow mb-4">
+  <div class="card-body">
+    <table class="table table-bordered table-hover">
+      <thead class="table-dark">
+        <tr>
+          <th>ID</th>
+          <th>Username</th>
+          <th>Photo</th>
+          <th>Status</th>
+          <th>Suspend</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+      <tbody>
+      {% for u in users %}
+        {% if u.role == "student" %}
+        <tr>
+          <td>{{ u.id }}</td>
+<td>{{ u.username }}</td>
+
+<td>
+  {% if u.photo and u.photo != '' %}
+    <img src="{{ url_for('static', filename='student_photos/' + u.photo) }}"
+         style="width:50px;height:50px;border-radius:50%; object-fit:cover;">
+  {% else %}
+    <img src="{{ url_for('static', filename='default.png') }}"
+         style="width:50px;height:50px;border-radius:50%;">
+  {% endif %}
+</td>
+            <td>
+  {% if u.approved %}
+    ✅ Active
+  {% else %}
+    ⏳ Pending
+  {% endif %}
+</td>
+
+<td>
+  <form action="/admin/suspend/{{ u.id }}" method="post" class="d-flex gap-2 justify-content-center">
+    <input type="number" name="days"
+           class="form-control form-control-sm"
+           placeholder="Days" min="1" required style="max-width:120px;">
+    <button class="btn btn-danger btn-sm">
+      Suspend
+    </button>
+  </form>
+</td>
+
+<td>
+  <form action="/admin/delete_student/{{ u.id }}" method="post">
+    <button class="btn btn-outline-danger btn-sm">
+      Delete
+    </button>
+  </form>
+</td>
+        </tr>
+        {% endif %}
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+
+<!-- ================= TEACHERS SECTION ================= -->
+<h4 class="section-title">👩‍🏫 Teachers</h4>
+<div class="mb-3">
+  <a href="/admin/add_teacher" class="btn btn-success">
+    ➕ Add Teacher
+  </a>
+</div>
+
+<div class="card shadow mb-4">
+  <div class="card-body">
+
+    <table class="table table-bordered table-hover align-middle text-center">
+      
+      <thead class="table-dark">
+        <tr>
+          <th>ID</th>
+          <th>Username</th>
+          <th>Photo</th>
+          <th>Subject</th>
+          <th>Role</th>
+          <th style="width:220px;">Suspend</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+
+      <tbody>
+      {% for u in users %}
+        {% if u.role == "teacher" %}
+        <tr>
+
+          <td>{{ u.id }}</td>
+          <td>{{ u.username }}</td>
+
+          <!-- ✅ PHOTO FIX -->
+          <td>
+            {% if u.photo %}
+              <img src="{{ url_for('static', filename='teacher_photos/' + u.photo) }}"
+                   style="width:50px; height:50px; object-fit:cover; border-radius:50%; cursor:pointer;"
+                   onclick="showPhoto(this.src)">
+            {% else %}
+              <img src="{{ url_for('static', filename='default.png') }}"
+                   style="width:50px; height:50px; border-radius:50%;">
+            {% endif %}
+          </td>
+
+          <!-- ✅ SUBJECT FIX -->
+          <td>
+            {% if u.subject %}
+              {{ u.subject }}
+            {% else %}
+              <span class="text-muted">Not Assigned</span>
+            {% endif %}
+          </td>
+
+          <td>Teacher</td>
+
+          <td>
+            <form action="/admin/suspend/{{ u.id }}" method="post" class="d-flex gap-2">
+              <input type="number" name="days"
+                     class="form-control form-control-sm"
+                     placeholder="Days" min="1" required>
+              <button class="btn btn-danger btn-sm">
+                Suspend
+              </button>
+            </form>
+          </td>
+
+          <td>
+            <form action="/admin/delete_teacher/{{ u.id }}" method="post"
+                  onsubmit="return confirm('Delete this teacher?')">
+              <button class="btn btn-outline-danger btn-sm">
+                Delete
+              </button>
+            </form>
+          </td>
+
+        </tr>
+        {% endif %}
+      {% endfor %}
+      </tbody>
+
+    </table>
+
+  </div>
+</div>
+<!-- ================= FULL APP ACCESS ================= -->
+<h4 class="section-title">⚙️ Full App Controls</h4>
+
+<div class="row mb-5">
+  <div class="col-md-4">
+    <a href="/admin/pookie_control" class="btn btn-outline-success w-100">
+      🧸 Pookie Controls
+    </a>
+  </div>
+  <div class="col-md-4">
+    <a href="/admin/roles" class="btn btn-outline-primary w-100">
+      👥 Role Manager
+    </a>
+  </div>
+  <div class="col-md-4">
+    <a href="/admin/analytics" class="btn btn-outline-dark w-100">
+      📊 Analytics
+    </a>
+  </div>
+</div>
+
+</div>
+
+<script>
+function filterStudents() {
+  const searchInput = document.getElementById("studentSearch").value.toLowerCase();
+  const statusFilter = document.getElementById("statusFilter").value;
+  const rows = document.querySelectorAll("#pendingStudentsTable tbody tr");
+
+  rows.forEach(row => {
+    const text = row.innerText.toLowerCase();
+    const rowStatus = row.getAttribute("data-status");
+
+    const matchesSearch = text.includes(searchInput);
+    const matchesStatus =
+      statusFilter === "all" || rowStatus === statusFilter;
+
+    row.style.display = (matchesSearch && matchesStatus) ? "" : "none";
+  });
+}
+</script>
+
+<div class="modal fade" id="photoModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-body text-center">
+        <img id="modalPhoto" src="" class="img-fluid rounded">
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function showPhoto(src) {
+  document.getElementById("modalPhoto").src = src;
+  const modal = new bootstrap.Modal(document.getElementById("photoModal"));
+  modal.show();
+}
+</script>
+
+</body>
+</html>

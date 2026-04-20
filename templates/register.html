@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+  <style>
+  .error-text {
+    color: #dc3545;
+    font-size: 0.85rem;
+  }
+</style>
+
+</head>
+
+<body class="bg-light d-flex justify-content-center align-items-center" style="height:100vh;">
+
+<div class="card p-4 shadow" style="width:420px;">
+  <h4 class="text-center mb-3">🧑‍🎓 Student Registration</h4>
+{% if error %}
+<div class="alert alert-danger text-center">
+  {{ error }}
+</div>
+{% endif %}
+{% if success %}
+<div class="alert alert-success text-center">
+  ✅ Registration successful. Waiting for admin approval.
+</div>
+{% endif %}
+
+  <form method="POST" action="/register" enctype="multipart/form-data">
+
+    <input class="form-control mb-1"
+       name="first_name"
+       placeholder="First Name"
+       value="{{ old.first_name if old }}"
+       required>
+{% if errors and errors.first_name %}
+  <div class="error-text">{{ errors.first_name }}</div>
+{% endif %}
+
+    <input class="form-control mb-2" name="last_name" placeholder="Last Name" required>
+
+    <input class="form-control mb-1"
+       name="phone"
+       placeholder="Phone Number"
+       value="{{ old.phone if old }}"
+       required>
+{% if errors and errors.phone %}
+  <div class="error-text">{{ errors.phone }}</div>
+{% endif %}
+
+
+    <input class="form-control mb-1"
+       type="password"
+       name="password"
+       placeholder="Password"
+       required>
+{% if errors and errors.password %}
+  <div class="error-text">{{ errors.password }}</div>
+{% endif %}
+
+
+    <input class="form-control mb-2" type="date" name="dob" required>
+
+    <input class="form-control mb-1"
+       type="email"
+       name="email"
+       placeholder="Email"
+       value="{{ old.email if old }}"
+       required>
+{% if errors and errors.email %}
+  <div class="error-text">{{ errors.email }}</div>
+{% endif %}
+
+
+    <textarea class="form-control mb-2" name="address" placeholder="Address" rows="2"></textarea>
+
+    <label class="form-label mt-2">Upload Photo</label>
+    <input class="form-control mb-1"
+       type="file"
+       name="photo"
+       accept=".png,.jpg,.jpeg"
+       onchange="previewPhoto(event)"
+       required>
+{% if errors and errors.photo %}
+  <div class="error-text">{{ errors.photo }}</div>
+{% endif %}
+
+<img id="photoPreview"
+     src=""
+     alt="Photo Preview"
+     class="img-thumbnail mt-2"
+     style="display:none; max-height:150px;">
+    <button class="btn btn-success w-100">Register</button>
+  </form>
+
+  <div class="text-center mt-3">
+    <a href="/login">Back to Login</a>
+  </div>
+
+  {% if msg %}
+  <div class="alert alert-info mt-3">{{ msg }}</div>
+  {% endif %}
+</div>
+<script>
+function previewPhoto(event) {
+    const file = event.target.files[0];
+    const preview = document.getElementById("photoPreview");
+
+    if (!file) {
+        preview.style.display = "none";
+        return;
+    }
+
+    const allowedTypes = ["image/png", "image/jpeg"];
+    if (!allowedTypes.includes(file.type)) {
+        alert("Only PNG or JPEG images are allowed");
+        event.target.value = "";
+        preview.style.display = "none";
+        return;
+    }
+
+    const reader = new FileReader();
+    reader.onload = function () {
+        preview.src = reader.result;
+        preview.style.display = "block";
+    };
+    reader.readAsDataURL(file);
+}
+</script>
+
+</body>
+</html>

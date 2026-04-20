@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+</head>
+<body class="p-4">
+
+<h3>Edit Student</h3>
+
+<form method="POST" enctype="multipart/form-data">
+
+  <input name="username" value="{{ student.username }}" class="form-control mb-2">
+
+  <input name="first_name" value="{{ student.first_name }}" class="form-control mb-2">
+  <input name="last_name" value="{{ student.last_name }}" class="form-control mb-2">
+  <input name="phone" value="{{ student.phone }}" class="form-control mb-2">
+
+  <input name="email" value="{{ student.email }}" class="form-control mb-2">
+  <input name="address" value="{{ student.address }}" class="form-control mb-2">
+
+  <input type="file" name="photo" class="form-control mb-2">
+
+  <button class="btn btn-primary">Update</button>
+
+</form>
+
+</body>
+</html>

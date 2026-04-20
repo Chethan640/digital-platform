@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>PDF Viewer</title>
+  <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+  <style>
+    body { margin: 0; }
+    iframe {
+      width: 100%;
+      height: 100vh;
+      border: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container-fluid">
+    <span class="navbar-brand">📄 PDF Viewer</span>
+    <a href="javascript:history.back()" class="btn btn-light btn-sm">⬅ Back</a>
+  </div>
+</nav>
+
+<iframe src="/pdf_file/{{ mid }}"></iframe>
+
+</body>
+</html>

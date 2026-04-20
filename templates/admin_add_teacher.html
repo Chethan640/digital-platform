@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Teacher</title>
+<link rel="stylesheet" href="/static/css/bootstrap.min.css">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+
+<h3>Add Teacher</h3>
+
+<form action="/admin/add_teacher" method="post" enctype="multipart/form-data">
+
+<div class="mb-3">
+<label>Username</label>
+<input type="text" name="username" class="form-control" required>
+</div>
+
+<div class="mb-3">
+<label>Password</label>
+<input type="password" name="password" class="form-control" required>
+</div>
+
+<div class="mb-3">
+<label>Subject</label>
+<input type="text" name="subject" class="form-control" placeholder="Example: Mathematics">
+</div>
+
+<div class="mb-3">
+<label>Upload Photo</label>
+<input type="file" name="photo" class="form-control">
+</div>
+
+<button class="btn btn-primary">
+Add Teacher
+</button>
+
+<a href="/admin" class="btn btn-secondary">
+Cancel
+</a>
+
+</form>
+
+</div>
+
+</body>
+</html>

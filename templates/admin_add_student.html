@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Student</title>
+  <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+</head>
+<body class="p-4">
+
+<h3>Add Student</h3>
+
+<form method="POST" enctype="multipart/form-data">
+
+  <input name="username" class="form-control mb-2" placeholder="Username" required>
+  <input name="password" type="password" class="form-control mb-2" placeholder="Password" required>
+
+  <input name="first_name" class="form-control mb-2" placeholder="First Name" required>
+  <input name="last_name" class="form-control mb-2" placeholder="Last Name" required>
+  <input name="phone" class="form-control mb-2" placeholder="Phone" required>
+
+  <input name="email" class="form-control mb-2" placeholder="Email">
+  <input name="address" class="form-control mb-2" placeholder="Address">
+
+  <input name="dob" type="date" class="form-control mb-2">
+
+  <input name="photo" type="file" class="form-control mb-2">
+
+  <button class="btn btn-success">Add Student</button>
+
+</form>
+
+</body>
+</html>

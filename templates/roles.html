@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Role Manager</title>
+  <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-4">
+  <h3>👥 Role Manager</h3>
+
+  <table class="table table-bordered mt-3">
+    <thead class="table-dark">
+      <tr>
+        <th>ID</th>
+        <th>Username</th>
+        <th>Current Role</th>
+        <th>Change Role</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      {% for u in users %}
+      <tr>
+        <td>{{ u[0] }}</td>
+        <td>{{ u[1] }}</td>
+        <td>{{ u[2] }}</td>
+
+        <td>
+          <a href="/admin/change_role/{{ u[0] }}/student" class="btn btn-success btn-sm">Student</a>
+          <a href="/admin/change_role/{{ u[0] }}/teacher" class="btn btn-primary btn-sm">Teacher</a>
+          <a href="/admin/change_role/{{ u[0] }}/admin" class="btn btn-danger btn-sm">Admin</a>
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+  <a href="/admin" class="btn btn-dark">⬅ Back</a>
+</div>
+
+</body>
+</html>

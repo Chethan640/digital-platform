@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Reset Password</title>
+  <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+</head>
+
+<body class="bg-light d-flex justify-content-center align-items-center" style="height:100vh;">
+
+<div class="card shadow p-4" style="width:380px;border-radius:16px;">
+  <h4 class="text-center mb-3">🔐 Reset Student Password</h4>
+
+  <p class="text-muted text-center">
+    Set a new password for the student
+  </p>
+
+  <form method="POST">
+    <input type="password" name="password"
+           class="form-control mb-3"
+           placeholder="New Password"
+           required>
+
+    <button class="btn btn-success w-100">
+      🔄 Reset Password
+    </button>
+  </form>
+
+  <div class="text-center mt-3">
+    <a href="/approve_students">⬅ Back to Approvals</a>
+  </div>
+</div>
+
+</body>
+</html>

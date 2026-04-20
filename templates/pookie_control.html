@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pookie Control</title>
+  <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-4">
+  <h3>🧸 Pookie AI Control</h3>
+
+  <div class="card p-3 mb-4">
+    <h5>Status:
+      {% if pookie_enabled %}
+        <span class="badge bg-success">Enabled</span>
+      {% else %}
+        <span class="badge bg-danger">Disabled</span>
+      {% endif %}
+    </h5>
+
+    <a href="/admin/toggle_pookie_global" class="btn btn-primary mt-2">
+      Toggle Pookie
+    </a>
+  </div>
+
+  <div class="row">
+    <div class="col-md-6">
+      <div class="card p-3 text-center shadow">
+        <h4>{{ total_questions }}</h4>
+        Total Questions
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <div class="card p-3 text-center shadow">
+        <h4>{{ today_questions }}</h4>
+        Today's Questions
+      </div>
+    </div>
+  </div>
+
+  <a href="/admin" class="btn btn-dark mt-4">⬅ Back</a>
+</div>
+
+</body>
+</html>

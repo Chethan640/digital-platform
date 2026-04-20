@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Teacher Dashboard | Rural Digital Learning</title>
+  <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+  <link rel="stylesheet" href="/static/css/all.min.css">
+
+  <style>
+    body { background:#f4f6f9; }
+    .sidebar {
+      height: 100vh;
+      background: #2e7d32;
+      color: white;
+      padding: 15px;
+    }
+    .sidebar a {
+      color: white;
+      text-decoration: none;
+      display: block;
+      padding: 10px;
+      border-radius: 6px;
+      margin-bottom: 5px;
+    }
+    .sidebar a:hover { background:#1b5e20; }
+    .card { border-radius: 14px; }
+  </style>
+</head>
+
+<body>
+
+<div class="container-fluid">
+  <div class="row">
+
+    <!-- SIDEBAR -->
+    <div class="col-md-2 sidebar">
+      <h5 class="mb-4">👩‍🏫 Teacher Panel</h5>
+
+      <a href="#classes"><i class="fas fa-school"></i> Classes</a>
+      <a href="#subjects"><i class="fas fa-book"></i> Subjects</a>
+      <a href="#chapters"><i class="fas fa-list"></i> Chapters</a>
+      <a href="#materials"><i class="fas fa-file-pdf"></i> Materials</a>
+
+      <hr>
+      <a href="/logout" class="text-danger">
+        <i class="fas fa-sign-out-alt"></i> Logout
+      </a>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="col-md-10 p-4">
+
+      <h3 class="mb-4">📚 Teacher Dashboard</h3>
+
+      <!-- ADD CLASS -->
+      <div id="classes" class="card mb-4 shadow">
+        <div class="card-body">
+          <h5>➕ Add Class</h5>
+          <form action="/add_class" method="POST" class="d-flex gap-2">
+            <input type="text" name="class_name" class="form-control" placeholder="Class name" required>
+            <button class="btn btn-success">Add</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- ADD SUBJECT -->
+      <div id="subjects" class="card mb-4 shadow">
+        <div class="card-body">
+          <h5>➕ Add Subject</h5>
+          <form action="/add_subject" method="POST" class="row g-2">
+            <div class="col-md-5">
+              <input type="text" name="subject_name" class="form-control" placeholder="Subject name" required>
+            </div>
+            <div class="col-md-5">
+              <select name="class_id" class="form-select" required>
+                {% for c in classes %}
+                <option value="{{ c.id }}">{{ c.class_name }}</option>
+                {% endfor %}
+              </select>
+            </div>
+            <div class="col-md-2">
+              <button class="btn btn-success w-100">Add</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- ADD CHAPTER -->
+      <div id="chapters" class="card mb-4 shadow">
+        <div class="card-body">
+          <h5>➕ Add Chapter</h5>
+          <form action="/add_chapter" method="POST" class="row g-2">
+            <div class="col-md-5">
+              <input type="text" name="chapter_name" class="form-control" placeholder="Chapter name" required>
+            </div>
+            <div class="col-md-5">
+              <select name="subject_id" class="form-select" required>
+                {% for s in subjects %}
+                <option value="{{ s.id }}">{{ s.subject_name }}</option>
+                {% endfor %}
+              </select>
+            </div>
+            <div class="col-md-2">
+              <button class="btn btn-success w-100">Add</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- UPLOAD MATERIAL (FIXED) -->
+      <div id="materials" class="card mb-4 shadow">
+        <div class="card-body">
+          <h5>📤 Upload PDF / Video</h5>
+
+          <!-- 🔥 IMPORTANT FIX HERE -->
+          <form action="/upload_material" method="POST" enctype="multipart/form-data" class="row g-2">
+            <div class="col-md-5">
+              <select name="chapter_id" class="form-select" required>
+                {% for ch in chapters %}
+                <option value="{{ ch.id }}">{{ ch.chapter_name }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="col-md-5">
+              <input type="file" name="file" class="form-control" required>
+            </div>
+
+            <div class="col-md-2">
+              <button class="btn btn-primary w-100">Upload</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- MATERIAL LIST -->
+      <div class="card shadow">
+        <div class="card-body">
+          <h5>📂 Uploaded Materials</h5>
+
+          <table class="table table-striped align-middle">
+            <thead class="table-dark">
+              <tr>
+                <th>ID</th>
+                <th>Chapter</th>
+                <th>Type</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for m in materials %}
+              <tr>
+                <td>{{ m.id }}</td>
+                <td>{{ m.chapter_name }}</td>
+                <td>{{ m.type }}</td>
+                <td>
+                  {% if m.type == "pdf" %}
+                  <a href="/pdf/{{ m.id }}" target="_blank" class="btn btn-sm btn-info">
+                    View
+                  </a>
+                  {% endif %}
+                  <a href="/delete_material/{{ m.id }}"
+                     class="btn btn-sm btn-danger"
+                     onclick="return confirm('Delete material?')">
+                     Delete
+                  </a>
+                </td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+
+        </div>
+      </div>
+<!-- ================= TEACH POOKIE ================= -->
+<h5 class="mt-4">🧸 Teach Pookie (Chapter-wise)</h5>
+
+<select id="p_chapter" class="form-select mb-2">
+  {% for ch in chapters %}
+  <option value="{{ ch.id }}">{{ ch.chapter_name }}</option>
+  {% endfor %}
+</select>
+
+<input id="pq" class="form-control mb-2"
+       placeholder="Student question">
+
+<textarea id="pa" class="form-control mb-2"
+          placeholder="Correct answer (simple language)"></textarea>
+
+<button class="btn btn-success" onclick="teachPookie()">
+  📘 Teach Pookie
+</button>
+
+<div id="teachStatus" class="mt-2"></div>
+
+<script>
+function teachPookie(){
+  fetch("/teach_pookie",{
+    method:"POST",
+    headers:{"Content-Type":"application/x-www-form-urlencoded"},
+    body:
+      "chapter_id="+document.getElementById("p_chapter").value+
+      "&question="+encodeURIComponent(document.getElementById("pq").value)+
+      "&answer="+encodeURIComponent(document.getElementById("pa").value)
+  })
+  .then(r=>r.json())
+  .then(d=>{
+    if(d.status==="success"){
+      document.getElementById("teachStatus").innerHTML =
+        "✅ <b>Pookie learned this chapter concept!</b>";
+      pq.value=""; pa.value="";
+    }
+  });
+}
+</script>
+<hr class="my-4">
+
+
+  
+
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

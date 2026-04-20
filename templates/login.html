@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Login | JAANKARI</title>
+
+  <!-- OFFLINE CSS -->
+  <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+  <link rel="stylesheet" href="/static/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      background: #eef1f7;
+      min-height: 100vh;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .login-wrapper {
+      width: 100%;
+      min-height: 100vh;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* IMAGE */
+    .left-panel {
+      height: 38vh;
+      background: url("/static/images/illustration.jpg") center center / cover no-repeat;
+    }
+
+    /* RIGHT */
+    .right-panel {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 28px 16px;
+    }
+
+    .login-card {
+      width: 100%;
+      max-width: 460px;
+      background: #ffffff;
+      padding: 36px 28px;
+      border-radius: 22px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.14);
+      margin-top: -48px;
+    }
+
+    /* BRAND WITH LOGO */
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 6px;
+    }
+
+    .brand-logo {
+      width: 42px;
+      height: 42px;
+      object-fit: contain;
+    }
+
+    .brand-text {
+      font-size: 34px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      color: #4f46e5;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      color: #555;
+      margin-bottom: 22px;
+      line-height: 1.5;
+    }
+
+    .intro {
+      font-size: 14px;
+      color: #333;
+      line-height: 1.7;
+      margin-bottom: 18px;
+    }
+
+    .pookie {
+      background: linear-gradient(135deg, #eef2ff, #f8f9ff);
+      border-left: 4px solid #4f46e5;
+      border-radius: 14px;
+      padding: 14px;
+      font-size: 14px;
+      color: #333;
+      line-height: 1.6;
+      margin-bottom: 26px;
+    }
+
+    .section-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #444;
+      margin-bottom: 10px;
+      margin-top: 10px;
+    }
+
+    /* ROLE */
+    .role-btn {
+      border-radius: 22px;
+      font-size: 14px;
+      padding: 9px 0;
+    }
+
+    .active-role {
+      background: #4f46e5 !important;
+      color: #fff !important;
+      border-color: #4f46e5 !important;
+    }
+
+    .admin-glow {
+      box-shadow: 0 0 12px #ff9800;
+      border: 2px solid #ff9800;
+    }
+
+    /* FORM */
+    label {
+      font-size: 13px;
+      color: #555;
+      margin-bottom: 6px;
+    }
+
+    .form-control {
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 14px;
+      border: 1px solid #d0d4e4;
+    }
+
+    .form-control:focus {
+      border-color: #4f46e5;
+      box-shadow: none;
+    }
+
+    .login-btn {
+      border-radius: 14px;
+      font-size: 16px;
+      background: linear-gradient(135deg, #4f46e5, #6366f1);
+      border: none;
+      padding: 14px;
+      font-weight: 600;
+      margin-top: 10px;
+    }
+
+    .login-btn.loading {
+      background: #aaa;
+      pointer-events: none;
+    }
+
+    .footer-text {
+      font-size: 12px;
+      color: #777;
+      margin-top: 18px;
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    /* DESKTOP */
+    @media (min-width: 769px) {
+
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .login-wrapper {
+        width: 90%;
+        height: 88vh;
+        flex-direction: row;
+        border-radius: 26px;
+        box-shadow: 0 30px 60px rgba(0,0,0,0.25);
+        overflow: hidden;
+      }
+
+      .left-panel {
+        width: 50%;
+        height: auto;
+      }
+
+      .right-panel {
+        width: 50%;
+        align-items: center;
+        padding: 0;
+      }
+
+      .login-card {
+        margin-top: 0;
+        padding: 46px;
+        box-shadow: none;
+      }
+
+      .brand-text {
+        font-size: 38px;
+      }
+
+      .brand-logo {
+        width: 60px;
+        height: 60px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="login-wrapper">
+
+  <div class="left-panel"></div>
+
+  <div class="right-panel">
+    <div class="login-card">
+
+      <!-- BRAND WITH LOGO -->
+      <div class="brand-row">
+        <img src="/static/images/logo.png" class="brand-logo" alt="JAANKARI Logo">
+        <div class="brand-text">JAANKARI</div>
+      </div>
+
+      <div class="subtitle">
+        A Rural Digital Learning Platform designed to deliver quality education
+        with offline access and AI-powered assistance.
+      </div>
+
+      <div class="intro">
+        Sign in to continue your learning journey. JAANKARI empowers students,
+        teachers, and administrators to access knowledge, manage learning
+        activities, and support rural education without internet dependency.
+      </div>
+
+      <div class="pookie" id="pookieText">
+        Please choose your role below and enter your credentials to securely
+        access the platform.
+      </div>
+
+      <div class="section-title">Select Your Role</div>
+
+      <div class="btn-group w-100 mb-3">
+        <button class="btn btn-outline-primary role-btn active-role"
+                id="studentBtn" onclick="setRole('student')">Student</button>
+        <button class="btn btn-outline-primary role-btn"
+                id="teacherBtn" onclick="setRole('teacher')">Teacher</button>
+        <button class="btn btn-outline-primary role-btn"
+                id="adminBtn" onclick="setRole('admin')">Admin</button>
+      </div>
+
+      {% if error %}
+      <div class="alert alert-danger py-1">{{ error }}</div>
+      {% endif %}
+
+      <div class="section-title">Login Details</div>
+
+      <form method="POST" action="/login" onsubmit="loginAnim()">
+        <input type="hidden" name="role" id="role" value="student">
+
+        <div class="mb-3">
+          <label>Username</label>
+          <input type="text" name="username" class="form-control"
+                 placeholder="Enter your registered username" required>
+        </div>
+
+        <div class="mb-3">
+          <label>Password</label>
+          <input type="password" name="password" class="form-control"
+                 placeholder="Enter your secure password" required>
+        </div>
+        
+        <div class="text-end mt-2">
+  <a href="javascript:void(0)"
+     id="forgotLink"
+     onclick="openForgotModal()"
+     style="font-size:13px; display:none;">
+     Forgot Password?
+  </a>
+</div>
+        <button id="loginBtn" class="btn btn-primary w-100 login-btn">
+          Sign In to JAANKARI
+        </button>
+      </form>
+
+      <div class="footer-text">
+        Fully Offline • AI-Powered Learning for Rural Education
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- JS (UNCHANGED) -->
+<script>
+const pookieText = document.getElementById("pookieText");
+
+function speak(text, lang="en-US") {
+  const msg = new SpeechSynthesisUtterance(text);
+  msg.lang = lang;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(msg);
+}
+
+function setRole(role) {
+  document.getElementById("role").value = role;
+
+  ["studentBtn","teacherBtn","adminBtn"].forEach(id=>{
+    document.getElementById(id).classList.remove("active-role","admin-glow");
+  });
+
+  const btn = document.getElementById(role+"Btn");
+  btn.classList.add("active-role");
+
+  if(role==="admin") btn.classList.add("admin-glow");
+
+  let text = "";
+  if(role==="student") {
+    text = "You are logging in as a student. Access classes, lessons, and learning resources.";
+    speak("Hello student. Welcome to Jaankari.", "en-US");
+  }
+  if(role==="teacher") {
+    text = "You are logging in as a teacher. Manage content and support student learning.";
+    speak("Hello teacher. Welcome to Jaankari.", "en-US");
+  }
+  if(role==="admin") {
+    text = "Administrator access enabled. System configuration and management tools available.";
+    speak("ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਐਡਮਿਨ। ਜਾਨਕਾਰੀ ਵਿੱਚ ਤੁਹਾਡਾ ਸੁਆਗਤ ਹੈ", "pa-IN");
+  }
+
+  pookieText.innerHTML = text;
+}
+
+function loginAnim() {
+  const btn = document.getElementById("loginBtn");
+  btn.classList.add("loading");
+  btn.innerHTML = "Signing in...";
+}
+</script>
+
+</body>
+</html>

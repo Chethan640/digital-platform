@@ -1,0 +1,24 @@
+<h4>👥 Role Manager</h4>
+
+<table class="table table-bordered">
+<tr>
+  <th>User</th>
+  <th>Role</th>
+  <th>Action</th>
+</tr>
+
+{% for u in users %}
+<tr>
+  <td>{{ u.username }}</td>
+  <td>{{ u.role }}</td>
+  <td>
+    <a href="/admin/suspend/{{ u.id }}/24" class="btn btn-warning btn-sm">
+      Suspend 24h
+    </a>
+    <a href="/admin/unsuspend/{{ u.id }}" class="btn btn-success btn-sm">
+      Unsuspend
+    </a>
+  </td>
+</tr>
+{% endfor %}
+</table>

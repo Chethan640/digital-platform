@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Reset Admin Password</title>
+  <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+</head>
+
+<body class="bg-light">
+
+<nav class="navbar navbar-dark bg-danger">
+  <div class="container-fluid">
+    <span class="navbar-brand">🔐 Admin Password Reset</span>
+    <a href="/admin" class="btn btn-light btn-sm">Back</a>
+  </div>
+</nav>
+
+<div class="container mt-5" style="max-width: 420px;">
+
+  <div class="card shadow">
+    <div class="card-body">
+
+      <h5 class="text-center mb-3">Reset Admin Password</h5>
+
+      {% if msg %}
+        <div class="alert alert-info text-center">{{ msg }}</div>
+      {% endif %}
+
+      <form method="POST">
+        <div class="mb-3">
+          <label>New Password</label>
+          <input type="password" name="password" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+          <label>Confirm Password</label>
+          <input type="password" name="confirm" class="form-control" required>
+        </div>
+
+        <button class="btn btn-danger w-100">
+          🔄 Reset Password
+        </button>
+      </form>
+
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

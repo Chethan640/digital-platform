@@ -1,0 +1,314 @@
+Our Wondrous WorldOur Wondrous World
+ Textbook for Grade 5
+ The World Around Us
+0_Prelims.indd   10_Prelims.indd   1 11-Jul-25   2:11:04 PM11-Jul-25   2:11:04 PM
+
+First Edition
+July 2025 Aashada 1947
+PD 700T BS© National Council of Educational  
+Research and Training, 2025
+`` 65.00ALL RIGHTS RESERVED
+ No part of this publication may be reproduced, stored in a retrieval system or transmitted, in any form or by any means, electronic, mechanical, photocopying, recording or otherwise without the prior permission of the publisher.
+ This book is sold subject to the condition that it shall not, by way of trade,  be lent,  
+ re-sold, hired out or otherwise disposed of without the publisher’s consent, in any form of binding or cover other than that in which it is published.
+ The correct price of this publication is the price printed on this page, Any revised price indicated by a rubber stamp or by a sticker or by any other means is incorrect and should be unacceptable.
+OFFICES OF THE PUBLICATION  
+DIVISION, NCERT
+NCERT CampusSri Aurobindo Marg
+New Delhi 110 016   Phone : 011-26562708
+108, 100 Feet Road Hosdakere Halli ExtensionBanashankari III Stage
+Bengaluru 560 085   Phone : 080-26725740  
+Navjivan Trust BuildingP.O.Navjivan 
+Ahmedabad 380 014   Phone : 079-27541446
+CWC CampusOpp. Dhankal Bus StopPanihati
+Kolkata 700 114   Phone : 033-25530454
+CWC ComplexMaligaon  
+Guwahati 781 021   Phone : 0361-2674869  
+Publication Team
+Head, Publication  : M.V. Srinivasan
+Division  
+Chief Editor  : Bijnan Sutar
+Chief Production  : Jahan Lal
+Officer (In charge)
+Chief Business  : Amitabh Kumar
+Manager   
+Assistant Production  : Prakash Veer Singh 
+Officer
+Cover, Layout and Illustrations
+Junaid Digital Arts
+FajruddinPrinted on 80 GSM paper with NCERT watermark
+Published at the Publication Division 
+by the Secretary, National Council of Educational Research and Training, Sri Aurobindo Marg, New Delhi  
+110 016 and printed at Ankur Offset Pvt. Ltd., A-54, Sector-63, Noida - 201 301 (U.P.)ISBN 978-93-5729-030-20535 – Our WOndrOus  WOrld
+Textbook for Grade 5 of The World Around Us
+0_Prelims.indd   20_Prelims.indd   2 14-Jul-25   3:01:38 PM14-Jul-25   3:01:38 PM
+
+The foundational stage in school education, as envisaged by the 
+National Education Policy (NEP) 2020, serves as the cornerstone for the holistic development of children. It enables students not only to imbibe the invaluable samskaras rooted in our country’s ethos 
+and constitutional framework, but also to acquire basic literacy and numeracy. This foundation equips them to transition seamlessly into a more challenging preparatory stage.
+The preparatory stage acts as a bridge between the foundational 
+and the middle stages, spanning three years from Grades 3 to 5. The education provided during this stage builds upon the pedagogical approaches of the foundational stage. While the play-way, discovery, and the activity-based learning methods continue, students are also introduced to textbooks and formal classroom settings. This introduction aims to establish a foundation across curricular areas, promoting holistic learning and self-exploration through reading, writing, speaking, thinking, drawing, singing, and playing. This comprehensive approach encompasses physical education, art education, environmental education, languages, mathematics, basic science and social sciences, ensuring that students are well-prepared both at the cognitive-sensitive and physical-emotional 
+levels to effortlessly transition to the middle  stage.
+Adhering to the recommendations of the National Curriculum 
+Framework for School Education (NCF-SE) 2023, brought out, as a follow-up to the NEP 2020, a new subject area called ‘The World Around Us’ at the preparatory stage is introduced. This subject aims to provide environmental education through an experiential learning approach, connecting students’ experiences with the basic concepts of different subject areas, which they will study at the middle stage.
+Our Wondrous World, the textbook for The World Around Us, 
+has been designed to help students connect their day-to-day learning about their world to the basic concepts of various subject 
+areas  — science, social sciences and environmental education. It 
+aims to enhance their sensitivity towards their environment, develop skills to work with the community, and foster a positive attitude towards various professions.
+Our Wondrous World emphasises conceptual understanding, 
+critical thinking, creativity, and the values and dispositions essential for this developmental stage. It incorporates cross-cutting themes such as inclusion, multilingualism, gender equality, and cultural rootedness, integrating appropriate ICT tools and school-based assessments.Foreword
+0_Prelims.indd   30_Prelims.indd   3 11-Jul-25   2:11:04 PM11-Jul-25   2:11:04 PM
+
+iv
+In Grades 3 and 4, students were familiarised with units  — Our 
+Communities, Life Around Us, Health and Well-being, Things 
+Around Us and Our Environment. Grade 5 being the final year of the preparatory stage enables students for the middle stage in a complimentary way. It lays a sound foundation for students in science and social science, so that they are ready to learn these subjects separately from middle stage. The Grade 5 students are familiarised with vibrant India, important role of water through the example of river Godavari, health and well-being at home and school, what and how of different things around the students, and the environment on and around the planet Earth. Content and processes have been designed by keeping in view the age, experiences, interests and diversity of students everywhere. This textbook also carries a wide range of interesting facts about India’s traditions, culture and achievements.
+Student’s innate curiosity at this stage needs to be nurtured by 
+addressing their questions and designing activities based on the core learning principles. While the play-way method continues, the nature of toys and games used for teaching evolves to enhance the engagement rather than mere attraction.
+While this textbook is valuable, students also need to explore 
+additional resources on the subject. School libraries should facilitate this extended learning, and parents and teachers should support their endeavours.
+An effective learning environment motivates students, keeps 
+them engaged and fosters curiosity and wonder  — vital for learning. 
+I recommend this textbook with confidence to all students 
+and teachers at the preparatory stage. I extend my gratitude to everyone involved in its development, hopeful that it will meet the expectations. As NCERT remains committed to systemic reforms and improving the publication quality, we welcome feedback to refine the 
+textbook  content.
+ Dinesh Prasad Saklani
+ Director
+New Delhi  National Council of Educational
+28 June 2025  Research and Training
+0_Prelims.indd   40_Prelims.indd   4 11-Jul-25   2:11:05 PM11-Jul-25   2:11:05 PM
+
+The National Curriculum Framework for School Education (NCF-SE) 
+2023 in alignment with the National Education Policy (NEP) 2020 has introduced The World Around Us (TWAU) as a core curricular 
+area at the preparatory stage of school education for Grades 3  – 5. As 
+described in NCF-SE 2023, it aims to address the natural curiosity of students and help them gain a more systematic understanding of the natural, physical and social environment in their immediate context. Guided by the policy and the curriculum framework, the TWAU textbook is designed as a learning companion that encourages observation, questioning, investigation, reflection, and expression among students. It integrates science, social science, environmental studies, and foundational and vocational skills into one cohesive narrative, promoting interdisciplinary thinking and action. Through this approach, students begin to recognise patterns, processes and relationships between people and nature, cause and consequence, tradition and change.
+The Grade 5 textbook of TWAU, Our Wondrous World, continues 
+the journey from the foundations laid in Grades 3 and 4. As students progress into the final year of the preparatory stage, this book reinforces experiences of exploration, experiments, play and discovery by guiding learners toward more structured, yet interactive learning. The textbook embodies the core principles of experiential learning through nature walks, observations, interviews, model-making, experiments and surveys. Students 
+are encouraged to apply the basics of the scientific methods  — to 
+observe, hypothesise, test and conclude. In doing so, they also develop environmental awareness, ethical reasoning, empathy and a sense of responsibility towards others, and the planet.
+With the vision of developing cognitive, emotional, and physical 
+capacities through holistic and integrated learning, this textbook adopts a student-centric, activity-rich and inquiry-driven pedagogy. It also supports a gradual progression from immediate surroundings to broader contexts. This structured exploration of the environment is assumed to develop the competencies identified for preparatory stage through TWAU based on the curricular goals identified in  
+NCF-SE 2023. While designing and developing the content and activities, effort has been made for providing students with varied experiences of exploring environment, which helps students to understand the interdependence in the world and develop sensitivity towards environmental, and social issues. Throughout the book, inputs have been given for students to recognise the importance of About the Textbook
+0_Prelims.indd   50_Prelims.indd   5 11-Jul-25   2:11:05 PM11-Jul-25   2:11:05 PM
+
+vi
+safety of self and others, gearing towards their responsible behaviour 
+in different situations. Collection of data and their analysis through observation, experiments and social survey would surely provide seeds of skills of questioning, and arriving at probable solutions. The book also tries to provide basic understanding of the concepts that would be discussed in different disciplines at middle stage. In addition, the book provides experience of map reading and interpretation as tools of exploring the world. 
+The Indian Knowledge System (IKS) is organically integrated, 
+offering students a lens to value indigenous practices, local crafts, folklore, and the wisdom of communities. Language, mathematics, and arts are also naturally embedded through cross-disciplinary activities. Designed with inclusivity and diversity at its heart, this book provides unique experiences for learners of different abilities and backgrounds. It encourages collaborative learning, respects multilingual contexts, and fosters the values of care, cooperation and democratic citizenship.
+The textbook has 10 chapters, structured into five thoughtfully 
+curated units  — Life Around Us, Health and Well-being, Incredible 
+India, Things Around Us and Our Amazing Planet. The book provides opportunities for students to engage with real-life issues, local knowledge systems, and diverse cultures spread across our nation. Each unit has briefly outlined the desired competencies and the concepts covered. It is attempted to follow different approaches 
+in each chapter. In the form of a narrative, Chapter 1: ‘Water  — The 
+Essence of Life’ emphasises how we need to be responsible and why it is important to maintain the balance in nature. This is followed by Chapter 2: ‘Journey of a River’ which is written in the form of an autobiography of the river Godavari to show how environmental, social and economic aspects are interconnected. Chapter 3: ‘The Mystery of Food’ uses an exploratory style, emphasising looking at things in the world around us that we do not see with the naked eye, 
+for example, the discussion on microbes. Chapter 4:  ‘Our School  — A 
+Happy Place’ is based on research, planning and action. Chapter 
+5: ‘Our Vibrant Country’ is about learning through things that are 
+around us that we have not noticed or examined like the currency 
+notes. Chapter 6:  ‘Some Unique Places’ is a travelogue about 
+discovering unique places in India, while Chapters 7 and 8 use 
+activities and experiments to engage students. Chapter 7: ‘Energy  — 
+How Things Work’ and Chapter 8: ‘Clothes  — How Things are Made’ 
+are extension of the themes  — how things work and how things 
+are made as discussed in Grades 3 and 4. Chapter 9:  ‘Rhythms of 
+Nature’ gets students to note observations in the journal provided at the back of the book. Looking at things from historical perspectives 
+0_Prelims.indd   60_Prelims.indd   6 11-Jul-25   2:11:05 PM11-Jul-25   2:11:05 PM
+
+vii
+in the form of short stories is the main focus of the Chapter 10: 
+‘Earth  — Our Shared Home’ through which the concept of ‘Earth’ 
+as a well-connected planet is being exposed to students. In the 
+chapter, we are also highlighting the connections between what we do and the environment around us. In brief, the students are exposed to the world around us, how it is made, where things come from, what is their history, how we could be vulnerable and how we can act responsibly by understanding how the world around us is interconnected and how our ancient Indian philosophy of treating the world as one family, ‘Vasudhaiva Kutumbakam’, is important for sustainability. This book provides scope for students to record their observations in four quarters of the year in ‘Seasons’ Journal’ at the end. Teachers would guide students for doing so.
+Assessment is integrated into the learning process through 
+reflective exercises, projects, group work, and creative expressions. ‘Let us reflect’ sections promote self-assessment and metacognition in alignment with the competencies given in the NCF-SE. Questions are placed in the book to promote critical thinking. The teacher needs to be more of a facilitator than someone who has all the answers. The teacher is encouraged to vary and extend the activities in the book as well as to initiate discussion in the classroom. The intention is to encourage the spirit of inquiry and openness to questions that may seem outside the curriculum. Some of these may deserve a discussion, if not an answer. ‘Notes to the Teacher’ offers guidance on facilitating rich classroom discussions and adapting content to local contexts. It is also important that teachers use adequate learning teaching materials such as maps and globes as without these, the designed activities would be incomplete and there is fear of achieving the competencies.
+Ultimately, Our Wondrous World aims to kindle a lifelong curiosity 
+and joy in learning, enabling students to see their lives as part of a larger, interconnected world. It serves as a bridge between lived experiences and abstract ideas, between the local and the global, and between learning and living. The book has been designed as an exciting tool for the hands of the teacher and the student. The book aims to inculcate a sense of pride in India’s rich diversity, which is our strength. We hope that this textbook will provide a strong foundation for developing a wide range of competencies in students in the years ahead.
+ Dhanya Krishnan
+ Associate Professor and Member Coordinator
+ Department of Elementary Education
+ National Council of Educational  
+ Research and Training, New Delhi
+0_Prelims.indd   70_Prelims.indd   7 11-Jul-25   2:11:05 PM11-Jul-25   2:11:05 PM
+
+CONSTITUTION OF INDIA
+Part III (Articles 12 – 35)
+(Subject to certain conditions, some exceptions
+and reasonable restrictions)
+guarantees these
+Fundamental Rights
+Right to Equality
+before law and equal protection of laws;
+irrespective of religion, race, caste, sex or place of birth;
+of opportunity in public employment;
+by abolition of untouchability and titles.
+Right to Freedom
+of expression, assembly , association, movement, residence and profession;
+of certain protections in respect of conviction for offences;
+of protection of life and personal liberty;
+of free and compulsory education for children between the age of six  and fourteen years;
+of protection against arrest and detention in certain cases.
+Right against Exploitationfor prohibition of traffic in human beings and forced labour;
+for prohibition of employment of children in hazardous jobs.
+Right to Freedom of Religionfreedom of conscience and free profession, practice and propagation of religion;
+freedom to manage religious affairs;
+freedom as to payment of taxes for promotion of any particular religion;
+freedom as to attendance at religious instruction or religious worship in certain
+educational institutions.
+Cultural and Educational Rights
+for protection of interests of minorities ;
+for minorities to establish and administer educational institutions;
+saving of certain Laws 31A–31D.
+Right to Constitutional Remedies
+by issuance of directions or orders or writs by the Supreme Court and High
+Courts for enforcement of these Fundamental Rights.
+0_Prelims.indd   80_Prelims.indd   8 11-Jul-25   2:11:05 PM11-Jul-25   2:11:05 PM
+
+1. M. C. Pant, Chancellor , National Institute of Educational 
+Planning and Administration (NIEPA), (Chairperson)
+2. Manjul Bhargava, Professor, Princeton University,  
+(Co-Chairperson) 
+3. Sudha Murty, Acclaimed Writer and Educationist 
+4. Bibek Debroy, Chairperson, Economic Advisory Council to the 
+Prime Minister (EAC  – PM)
+5. Shekhar Mande, Former Director General, CSIR; Distinguished 
+Professor, Savitribai Phule Pune University, Pune 
+6. Sujatha Ramdorai, Professor, University of British Columbia, 
+Canada
+7. Shankar Mahadevan, Music Maestro, Mumbai 
+8. U. Vimal Kumar, Director , Prakash Padukone Badminton 
+Academy, Bengaluru 
+9. Michel Danino, Visiting Professor, IIT  – Gandhinagar 
+10. Surina Rajan, IAS (Retd.), Haryana, Former Director General, 
+HIPA 
+11. Chamu Krishna Shastri, Chairperson, Bharatiya Bhasha Samiti, 
+Ministry of Education 
+12. Sanjeev Sanyal, Member, Economic Advisory Council to the 
+Prime Minister (EAC  – PM) 
+13. M.D. Srinivas, Chairperson, Centre for Policy Studies, Chennai 
+14. Gajanan Londhe, Head, Programme Office 
+15. Rabin Chhetri, Director , SCERT, Sikkim 
+16. Pratyusa Kumar Mandal, Professor, Department of Education in 
+Social Sciences, NCERT, New Delhi 
+17. Dinesh Kumar, Professor, Department of Education in Science 
+and Mathematics, NCERT, New Delhi 
+18. Kirti Kapur, Professor, Department of Education in Languages, 
+NCERT, New Delhi 
+19. Ranjana Arora, Professor and Head, Department of Curriculum Studies and Development, NCERT, New Delhi  
+(Member-Secretary)National Syllabus and Teaching Learning  
+Material Committee (NSTC) 
+0_Prelims.indd   90_Prelims.indd   9 11-Jul-25   2:11:05 PM11-Jul-25   2:11:05 PM
+
+Constitution of India
+Fundamental DutiesPart IV A (Article 51 A)
+It shall be the duty of every citizen of India —
+(a) to abide by the Constitution and respect its ideals and institutions, the
+National Flag and the National Anthem;
+(b) to cherish and follow the noble ideals which inspired our national strugglefor freedom;
+(c) to uphold and protect the sovereignty, unity and integrity of India;
+(d) to defend the country and render national service when called upon todo so;
+(e) to promote harmony and the spirit of common brotherhood amongst allthe people of India transcending religious, linguistic and regional orsectional diversities; to renounce practices derogatory to the dignity ofwomen;
+(f) to value and preserve the rich heritage of our composite culture;
+(g) to protect and improve the natural environment including forests, lakes,rivers, and wildlife, and to have compassion for living creatures;
+(h) to develop the scientific temper, humanism and the spirit of inquiry andreform;
+(i) to safeguard public property and to abjure violence;
+(j) to strive towards excellence in all spheres of individual and collectiveactivity so that the nation constantly rises to higher levels of endeavourand achievement;
+*(k) who is a parent or guardian, to provide opportunities for education tohis child or , as the case may be, ward between the age of six and
+fourteen years.
+Note: The Article 51A  containing Fundamental Duties was inserted by the Constitution
+(42nd Amendment) Act, 1976 S.1 1 (with ef fect from 3 January 1977).
+*(k) was inserted by the Constitution (86th Amendment) Act, 2002 S.4 (with ef fect
+from 1 April 2010).
+0_Prelims.indd   100_Prelims.indd   10 11-Jul-25   2:11:05 PM11-Jul-25   2:11:05 PM
+
+Kartikeya Sarabhai, Director , Centre for Environment Education 
+(CEE), Ahmedabad (Team Leader)
+Rabin Chhetri, Director , SCERT, Sikkim (Team Co-Leader) 
+Arun Naik, Professor, Azim Premji University, BengaluruBaren Kumar Raul, Senior Teacher and Educator, Mirambika Free 
+Progress School, New DelhiBinay Pattanayak, Chief Consultant, NSTC Programme Office, 
+NCERT, New DelhiGayatri Dave, Programme Coordinator, Centre for Environment 
+Education (CEE), Ahmedabad
+Geetika Malhotra Arora, PRT, The Heritage School, Rohini, New Delhi
+Gurpreet Kaur, Educator, Middle Programme, Heritage Xperiential 
+Learning School, GurugramK.V. Sridevi, Associate Professor, Department of Education, Regional 
+Institute of Education, AjmerMamata Pandya, Educator, Editor and Instructional Design 
+ConsultantPrashant Divekar, Head, Teachers Training Centre, Jnana 
+Prabodhini, PuneRamneek Walia, Teacher, Mahatma Gandhi International School, 
+Ahmedabad
+Sandeep Kumar, Assistant Professor, Department of Elementary 
+Education, NCERT, New Delhi Shamin Padalkar, Visiting Faculty, Indian Institute of Science 
+Education and Research, Pune
+Shankari Rao, TGT, Dr. Kalmadi Shamarao High School, Ganesh 
+Nagar, Pune
+Sukhvinder, Associate Professor, Department of Curriculum Studies 
+and Development, NCERT, New DelhiTarun Choubisa, Senior Consultant, NSTC Programme Office, 
+NCERT, New DelhiDhanya Krishnan, Associate Professor, Department of Elementary 
+Education, NCERT, New Delhi (Member-Coordinator) Textbook Development Team
+0_Prelims.indd   110_Prelims.indd   11 11-Jul-25   2:11:05 PM11-Jul-25   2:11:05 PM
+
+xii
+Reviewers
+Anurag Behar, Member, National Oversight Committee (NOC) 
+Shekhar C. Mande, Former Director General , CSIR, Distinguished 
+Professor, Bioinformatics Centre, Savitribai Phule Pune University, 
+Honorary Distinguished Scientist, National Centre for Cell 
+Science,  Pune
+Suniti Sanwal, Professor and Head, Department of Elementary 
+Education, NCERT, New Delhi; and Member-Convenor, Coordination 
+Committee, Curricular Area Group: Preparatory Stage
+0_Prelims.indd   120_Prelims.indd   12 11-Jul-25   2:11:05 PM11-Jul-25   2:11:05 PM
+
+The National Council of Educational Research and Training (NCERT) 
+acknowledges the guidance and support of the esteemed Chairperson, and members of the National Curriculum Framework Oversight Committee for their invaluable contributions in overseeing the translation of National Curriculum Framework for School Education (NCF-SE) perspectives into the textbook. The NCERT is also deeply grateful to the Chairperson, Co-chairperson, and the members of the National Syllabus and Teaching-Learning Material Development Committee for their continuous guidance, and thorough review of the textbook. Furthermore, the NCERT extends its heartfelt thanks to the Chairperson and members of the NSTC, Preparatory Stage and Sub-Group: The World Around Us as well as other relevant Curricular Area Groups (CAGs), for their support and guidelines on the cross-cutting themes. 
+The Council acknowledges the support of Amarendra Behera, 
+Head,  PRD and Professor, CIET; Pratyusa Kumar Mandal, Professor  
+and Head, DESS; Sunita Farkya, Professor and Head, DESM; Indrani 
+Bhaduri, Professor and Head, ESD; Vinay Singh, Professor and Head, 
+DEGSN; Mili Roy, Professor and Head, DGS; and Jyotsna Tiwari, 
+Professor and Head, DEAA, NCERT; along with their teams, for their meticulous efforts in ensuring the seamless integration of cross-curricular aspects throughout the textbook and linkages with other curricular areas. 
+The Council gratefully acknowledges the valuable contribution of 
+Prithi Nambiar, Senior Programme Director , Centre for Environment 
+Education, for her overall support and in editing the chapters. The Council also extends sincere thanks to Meena A. S., Programme 
+Coordinator; Archana Panicker, Programme Director; Nikita Iyer and 
+Kavya Agrahari, Project Officers , Centre for Environment Education, 
+for their dedicated support in developing content and assisting 
+in editing. 
+The Council is thankful to Riddhi Garg and Purva Bhatt, 
+Senior Consultants , NSTC Programme Office for their assitance in 
+editing the content. The Council acknowledges the contributions Acknowledgements
+0_Prelims.indd   130_Prelims.indd   13 11-Jul-25   2:11:05 PM11-Jul-25   2:11:05 PM
+
+xiv
+of Chetna Kaushik, Senior Research Associate and Trishna Nath, 
+Junior Project Fellow , DEE, NCERT. 
+The NCERT gratefully acknowledges the contributions of Ilma 
+Nasir,  Editor (contractual); Aastha Sharma, Editorial Assistant 
+(contractual); Adiba Tasneem, Ariba Usman, Deepti Garg, Praveen 
+Kumar, Jatinder Kumar, Rajan Dabur and Talha Faisal Khan, Proofreaders (contractual), Publication Division, NCERT. The Council 
+thanks Pawan Kumar Barriar, In-charge, DTP Cell; Sanju Sharma,  
+Ajay Kumar Prajapati, Pawan Kumar, Bittu Kumar Mahato, Vijay Shukla, Vivek Rajpoot and Manoj Kumar, Gandharv, Girish Goyal, Sageer Ahmad, Ayaz Ahmad Ansari, DTP Operators (contractual) for 
+giving this textbook its final  shape. The NCERT also appreciates 
+the efforts of Fatma Nasir, Artist, Publication Division, NCERT for 
+finalising the cover.
+0_Prelims.indd   140_Prelims.indd   14 11-Jul-25   2:11:05 PM11-Jul-25   2:11:05 PM
+
+Foreword iii
+About the Textbook  v
+Unit 1: Life Around Us
+Chapter 1: Water  — The Essence of Life  3
+Chapter 2: Journey of a River  21
+Unit 2: Health and Well-being 
+Chapter 3: The Mystery of Food  40
+Chapter 4: Our School  — A Happy Place  55
+Unit 3: Incredible India 
+Chapter 5: Our Vibrant Country  75
+Chapter 6: Some Unique Places  94
+Unit 4: Things Around Us
+Chapter 7: Energy  — How Things Work  114
+Chapter 8: Clothes  — How Things are Made  131
+Unit 5: Our Amazing Planet
+Chapter 9: Rhythms of Nature  147
+Chapter 10: Earth  — Our Shared Home  161Contents
+0_Prelims.indd   150_Prelims.indd   15 11-Jul-25   2:11:07 PM11-Jul-25   2:11:07 PM
+
+0_Prelims.indd   160_Prelims.indd   16 11-Jul-25   2:11:08 PM11-Jul-25   2:11:08 PM
+

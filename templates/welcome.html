@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>JAANKARI | Rural Digital Learning</title>
+
+  <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+
+  <style>
+    /* ================= BASE ================= */
+    body {
+      margin: 100;
+      height: 100vh;
+      font-family: 'Montserrat', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      color: white;
+
+      /* ===== LOGO INSPIRED BACKGROUND ===== */
+      background:
+        radial-gradient(circle at 20% 15%, rgba(255,255,255,0.08) 1px, transparent 2px),
+        radial-gradient(circle at 70% 25%, rgba(255,255,255,0.06) 1px, transparent 2px),
+        radial-gradient(circle at 40% 10%, rgba(255,255,255,0.05) 1px, transparent 2px),
+        linear-gradient(
+          180deg,
+          #0f2a3d 0%,     /* deep night blue */
+          #1e4b5f 35%,    /* teal dusk */
+          #3b6f73 55%,    /* horizon */
+          #e7b26a 85%,    /* sunrise gold */
+          #f3c98b 100%    /* warm sand */
+        );
+    }
+
+    /* ===== SUBTLE STAR TWINKLE ===== */
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(circle at 30% 20%, rgba(255,255,255,0.08) 1px, transparent 2px),
+        radial-gradient(circle at 60% 30%, rgba(255,255,255,0.06) 1px, transparent 2px),
+        radial-gradient(circle at 80% 15%, rgba(255,255,255,0.05) 1px, transparent 2px);
+      animation: twinkle 8s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+
+    @keyframes twinkle {
+      from { opacity: 0.4; }
+      to { opacity: 0.8; }
+    }
+
+    /* ================= APP CARD ================= */
+    .app {
+      width: 380px;
+      height: 720px;
+      background: linear-gradient(160deg, #0f0f0f, #181818);
+      border-radius: 32px;
+      box-shadow: 0 40px 90px rgba(0,0,0,.9);
+      padding: 30px;
+      position: relative;
+      z-index: 10;
+    }
+
+    /* ===== TEXT ===== */
+    .title {
+      font-size: 42px;
+      font-weight: 900;
+      letter-spacing: 4px;
+      margin-top: 40px;
+    }
+
+    .subtitle {
+      opacity: .75;
+      font-size: 15px;
+      margin-top: 8px;
+    }
+
+    /* ===== LOGO ===== */
+    .pookie {
+      width: 250px;
+      display: block;
+      margin: 70px auto 50px;
+      cursor: pointer;
+
+      
+    }
+
+    /* ===== BUTTONS ===== */
+    .actions {
+      position: absolute;
+      bottom: 40px;
+      width: calc(100% - 60px);
+    }
+
+    .btn {
+      width: 100%;
+      padding: 14px;
+      border-radius: 14px;
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+
+    .btn-login {
+      background: transparent;
+      border: 1px solid #bbb;
+      color: white;
+    }
+
+    .btn-register {
+      background: white;
+      color: black;
+      font-weight: 700;
+    }
+
+    .footer {
+      font-size: 12px;
+      opacity: .6;
+      text-align: center;
+      margin-top: 8px;
+    }
+
+    /* ===== THEME TOGGLE ===== */
+    #themeToggle {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: rgba(255,255,255,.12);
+      border: none;
+      color: rgb(129, 9, 9);
+      padding: 6px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    /* ===== LIGHT MODE ===== */
+    body.light {
+      background: linear-gradient(
+        180deg,
+        #dbeafe,
+        #fef3c7
+      );
+      color: #111;
+    }
+
+    body.light .app {
+      background: linear-gradient(160deg, #ffffff, #f1f1f1);
+      box-shadow: 0 30px 70px rgba(0,0,0,.25);
+    }
+
+    body.light .btn-login {
+      border: 1px solid #ccc;
+      color: #111;
+    }
+
+    body.light #themeToggle {
+      background: rgba(0,0,0,.08);
+      color: #111;
+    }
+  </style>
+</head>
+
+<body onload="voiceGreeting()">
+
+<div class="app">
+
+  <!-- THEME TOGGLE -->
+  <button id="themeToggle">🌙</button>
+
+  <!-- TEXT -->
+  <div class="title">JAANKARI</div>
+  <div class="subtitle">Offline Platform</div>
+
+  <!-- LOGO -->
+  <img src="/static/images/logo.png"
+       class="pookie"
+       onclick="voiceGreeting()"
+       title="JAANKARI Logo">
+
+  <!-- BUTTONS -->
+  <div class="actions">
+    <a href="/login" class="btn btn-login">
+      🔐 Login
+    </a>
+
+    <a href="/register" class="btn btn-register">
+      🧑‍🎓 Student Registration
+    </a>
+
+    <div class="footer">
+      Works fully offline | Powered by JAANKARI 🤖
+    </div>
+  </div>
+</div>
+
+<!-- ===== VOICE ===== -->
+<script>
+function voiceGreeting() {
+  if (!window.speechSynthesis) return;
+
+  window.speechSynthesis.cancel();
+
+  const english = new SpeechSynthesisUtterance(
+    "Hello! Welcome to Jaankari, your offline digital learning platform."
+  );
+  english.lang = "en-IN";
+  english.rate = 0.9;
+
+  const punjabi = new SpeechSynthesisUtterance(
+    "ਸਤ ਸ੍ਰੀ ਅਕਾਲ! ਜਾਨਕਾਰੀ ਵਿੱਚ ਤੁਹਾਡਾ ਸੁਆਗਤ ਹੈ।"
+  );
+  punjabi.lang = "pa-IN";
+  punjabi.rate = 0.9;
+
+  speechSynthesis.speak(english);
+  setTimeout(() => speechSynthesis.speak(punjabi), 3500);
+}
+
+/* ===== THEME TOGGLE ===== */
+document.getElementById("themeToggle").onclick = function () {
+  document.body.classList.toggle("light");
+  this.textContent =
+    document.body.classList.contains("light") ? "☀️" : "🌙";
+};
+</script>
+
+</body>
+</html>

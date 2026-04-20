@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Create Teacher</title>
+  <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+</head>
+
+<body class="bg-light">
+
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container-fluid">
+    <span class="navbar-brand">🛡 Admin – Create Teacher</span>
+    <a href="/admin" class="btn btn-outline-light btn-sm">⬅ Back</a>
+  </div>
+</nav>
+
+<div class="container mt-5" style="max-width:500px;">
+  <div class="card shadow">
+    <div class="card-body">
+      <h4 class="mb-3">👨‍🏫 New Teacher Account</h4>
+
+      {% if msg %}
+        <div class="alert alert-info">{{ msg }}</div>
+      {% endif %}
+
+      <form method="POST">
+        <input name="username" class="form-control mb-3"
+               placeholder="Teacher Username" required>
+
+        <input type="password" name="password"
+               class="form-control mb-3"
+               placeholder="Temporary Password" required>
+
+        <button class="btn btn-success w-100">
+          Create Teacher
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
